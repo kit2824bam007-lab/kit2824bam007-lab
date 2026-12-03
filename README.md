@@ -49,84 +49,7 @@ Worked on full-stack application development with React.js and Node.js.
 
 ---
 
-## 03 / Featured Projects
-
-### 01. DataSentry AI
-
-**Data Reliability & Verified Recovery Platform**
-
-<sub>PYTHON · POSTGRESQL · PGVECTOR · DOCKER</sub>
-
-A locally runnable data reliability platform designed to detect warehouse data faults, investigate root causes using deterministic evidence and incident memory, and validate recovery operations safely before production execution.
-
-- Detects data faults across raw, production and reporting layers.
-- Uses evidence-based root cause analysis.
-- Maintains incident memory using pgvector.
-- Tests allowlisted recovery SQL inside isolated schema sandboxes.
-- Supports controlled and verified recovery workflows.
-
-**Status:** In development
-
----
-
-### 02. DreamInk AI
-
-**AI Creative Writing, Poem & Story Studio**
-
-<sub>NEXT.JS · EXPRESS.JS · GEMINI API · DOCKER</sub>
-
-A multilingual AI writing studio that generates poems, stories, classical Tamil meters, sonnets and haikus with input grounding.
-
-- Supports Tanglish/Hinglish to native-script translanguaging.
-- Provides social-media canvas card export.
-- Maintains context across follow-up writing actions.
-- Implements multi-key API rotation and quota handling.
-- Includes automated tests for application reliability.
-
-**Status:** Deployed project, as shown in portfolio
-
----
-
-### 03. AI Smart Agriculture
-
-**Offline-First AI Smart Agriculture Advisory System**
-
-<sub>REACT · FLASK · MONGODB · SCIKIT-LEARN · PWA</sub>
-
-An offline-first agricultural advisory application designed to support farmers in low-connectivity rural areas.
-
-- Built a Progressive Web App using service workers and IndexedDB with automatic synchronization.
-- Trained a Random Forest model using soil and weather features for crop recommendations.
-- Explored climate-risk prediction and weather alerts.
-- Developed a Flask REST backend with MongoDB.
-- Created a bilingual English/Tamil farmer dashboard.
-
----
-
-### 04. TalentDNA
-
-**AI-Powered Talent Discovery & Internal Mobility Platform**
-
-<sub>NEXT.JS · TYPESCRIPT</sub>
-
-An internal talent marketplace designed to identify hidden employee skills and provide explainable AI-based recommendations.
-
-- Discovers skills from employee projects.
-- Supports Employee, Manager and HR role-based access.
-- Provides organizational dashboards and skill-gap forecasting.
-- Includes a Skill Bridge engine with 30+ skill-transfer pairs.
-
----
-
-### Additional Machine Learning Work
-
-- **ANN Binary Classification:** Developed a TensorFlow model using the Scikit-learn `make_moons` dataset, achieving 99% test accuracy.
-- **CNN Dog–Cat Classification:** Developed a convolutional neural network for image classification.
-- **Transformer Next-Token Prediction:** Explored self-attention and causal masking through a from-scratch implementation.
-
----
-
-## 04 / Technical Skills
+## 03 / Technical Skills
 
 | Category          | Technologies                                                       |
 | ----------------- | ------------------------------------------------------------------ |
@@ -139,7 +62,7 @@ An internal talent marketplace designed to identify hidden employee skills and p
 
 ---
 
-## 05 / Coding & Problem Solving
+## 04 / Coding & Problem Solving
 
 I regularly practise data structures, algorithms and programming challenges across coding platforms.
 
@@ -174,7 +97,7 @@ I regularly practise data structures, algorithms and programming challenges acro
 
 ---
 
-## 06 / Certifications
+## 05 / Certifications
 
 - NPTEL – Cloud Computing (Elite Certification)
 - Infosys Springboard – AI Foundation, Deep Learning and NLP
@@ -184,7 +107,7 @@ I regularly practise data structures, algorithms and programming challenges acro
 
 ---
 
-## 07 / GitHub Activity
+## 06 / GitHub Activity
 
 <div align="center">
 
@@ -196,7 +119,7 @@ I regularly practise data structures, algorithms and programming challenges acro
 
 ---
 
-## 08 / Let's Connect
+## 07 / Let's Connect
 
 **Interested in technology, meaningful projects and opportunities to learn and collaborate.**
 
