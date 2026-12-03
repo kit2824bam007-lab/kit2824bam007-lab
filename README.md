@@ -1,21 +1,18 @@
-\<!-- ================= HERO ================= -->
+<!-- ================= HERO ================= -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=180&section=header&text=ARCHANA%20DEVI%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20%7C%20DATA%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=65&descSize=14](https://capsule-render.vercel.app/api?type=rect\&color=gradient\&customColorList=12,20,24\&height=180\&section=header\&text=ARCHANA%20DEVI%20M\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=40\&desc=AI%20%7C%20DATA%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT\&descAlignY=65\&descSize=14)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=180&section=header&text=ARCHANA%20DEVI%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20%7C%20DATA%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=65&descSize=14" width="100%" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=9277C5&center=true&vCenter=true&width=650&lines=AI+%26+Data+Engineering+Enthusiast;Aspiring+Data+Engineer;Building+Intelligent+Applications;Turning+Ideas+into+Real+Solutions](https://readme-typing-svg.demolab.com?font=Georgia\&size=20\&duration=3000\&pause=1000\&color=9277C5\&center=true\&vCenter=true\&width=650\&lines=AI+%26+Data+Engineering+Enthusiast;Aspiring+Data+Engineer;Building+Intelligent+Applications;Turning+Ideas+into+Real+Solutions)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=9277C5&center=true&vCenter=true&width=650&lines=AI+%26+Data+Engineering+Enthusiast;Aspiring+Data+Engineer;Building+Intelligent+Applications;Turning+Ideas+into+Real+Solutions" alt="Typing SVG" />
 
 **Building practical software. Exploring intelligent systems. Engineering better solutions.**
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/kit2824bam007-lab](https://github.com/kit2824bam007-lab)">GitHub\</a> •
-\<a href="[https://leetcode.com/u/archanadevi007/](https://leetcode.com/u/archanadevi007/)">LeetCode\</a> •
-\<a href="[https://www.codechef.com/users/kit28aiml007](https://www.codechef.com/users/kit28aiml007)">CodeChef\</a> •
-\<a href="[https://codolio.com/profile/711524BAM007](https://codolio.com/profile/711524BAM007)">Codolio\</a>
+<a href="https://github.com/kit2824bam007-lab">GitHub</a> • <a href="https://leetcode.com/u/archanadevi007/">LeetCode</a> • <a href="https://www.codechef.com/users/kit28aiml007">CodeChef</a> • <a href="https://codolio.com/profile/711524BAM007">Codolio</a>
 
-\</div>
+</div>
 
 ---
 
@@ -58,7 +55,7 @@ Worked on full-stack application development with React.js and Node.js.
 
 **Data Reliability & Verified Recovery Platform**
 
-\<sub>PYTHON · POSTGRESQL · PGVECTOR · DOCKER\</sub>
+<sub>PYTHON · POSTGRESQL · PGVECTOR · DOCKER</sub>
 
 A locally runnable data reliability platform designed to detect warehouse data faults, investigate root causes using deterministic evidence and incident memory, and validate recovery operations safely before production execution.
 
@@ -76,7 +73,7 @@ A locally runnable data reliability platform designed to detect warehouse data f
 
 **AI Creative Writing, Poem & Story Studio**
 
-\<sub>NEXT.JS · EXPRESS.JS · GEMINI API · DOCKER\</sub>
+<sub>NEXT.JS · EXPRESS.JS · GEMINI API · DOCKER</sub>
 
 A multilingual AI writing studio that generates poems, stories, classical Tamil meters, sonnets and haikus with input grounding.
 
@@ -94,7 +91,7 @@ A multilingual AI writing studio that generates poems, stories, classical Tamil 
 
 **Offline-First AI Smart Agriculture Advisory System**
 
-\<sub>REACT · FLASK · MONGODB · SCIKIT-LEARN · PWA\</sub>
+<sub>REACT · FLASK · MONGODB · SCIKIT-LEARN · PWA</sub>
 
 An offline-first agricultural advisory application designed to support farmers in low-connectivity rural areas.
 
@@ -110,7 +107,7 @@ An offline-first agricultural advisory application designed to support farmers i
 
 **AI-Powered Talent Discovery & Internal Mobility Platform**
 
-\<sub>NEXT.JS · TYPESCRIPT\</sub>
+<sub>NEXT.JS · TYPESCRIPT</sub>
 
 An internal talent marketplace designed to identify hidden employee skills and provide explainable AI-based recommendations.
 
@@ -146,21 +143,25 @@ An internal talent marketplace designed to identify hidden employee skills and p
 
 I regularly practise data structures, algorithms and programming challenges across coding platforms.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://leetcode.com/u/archanadevi007/](https://leetcode.com/u/archanadevi007/)">
-\<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-\</a>
+<a href="https://leetcode.com/u/archanadevi007/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
 
-\<a href="[https://www.codechef.com/users/kit28aiml007](https://www.codechef.com/users/kit28aiml007)">
-\<img src="[https://img.shields.io/badge/CodeChef-Profile-704B37?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Profile-704B37?style=for-the-badge\&logo=codechef\&logoColor=white)" />
-\</a>
+<a href="https://www.codechef.com/users/kit28aiml007">
+<img src="https://img.shields.io/badge/CodeChef-Profile-704B37?style=for-the-badge&logo=codechef&logoColor=white" />
+</a>
 
-\<a href="[https://codeforces.com/profile/archana_bam007](https://codeforces.com/profile/archana_bam007)"> \<img src="[https://img.shields.io/badge/Codeforces-Profile-318CE7?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-Profile-318CE7?style=for-the-badge\&logo=codeforces\&logoColor=white)" /> \</a>
+<a href="https://codeforces.com/profile/archana_bam007">
+<img src="https://img.shields.io/badge/Codeforces-Profile-318CE7?style=for-the-badge&logo=codeforces&logoColor=white" />
+</a>
 
-\<a href="[https://codolio.com/profile/711524BAM007](https://codolio.com/profile/711524BAM007)"> \<img src="[https://img.shields.io/badge/Codolio-Profile-9277C5?style=for-the-badge](https://img.shields.io/badge/Codolio-Profile-9277C5?style=for-the-badge)" /> \</a>
+<a href="https://codolio.com/profile/711524BAM007">
+<img src="https://img.shields.io/badge/Codolio-Profile-9277C5?style=for-the-badge" />
+</a>
 
-\</div>
+</div>
 
 **Coding portfolio snapshot:**
 
@@ -185,13 +186,13 @@ I regularly practise data structures, algorithms and programming challenges acro
 
 ## 07 / GitHub Activity
 
-\<div align="center">
+<div align="center">
 
-\<img height="160" src="[https://github-readme-stats.vercel.app/api?username=kit2824bam007-lab&show_icons=true&hide_border=true&bg_color=FFFDF8&title_color=9277C5&icon_color=83A9D5&text_color=555555](https://github-readme-stats.vercel.app/api?username=kit2824bam007-lab\&show_icons=true\&hide_border=true\&bg_color=FFFDF8\&title_color=9277C5\&icon_color=83A9D5\&text_color=555555)" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=kit2824bam007-lab&show_icons=true&hide_border=true&bg_color=FFFDF8&title_color=9277C5&icon_color=83A9D5&text_color=555555" />
 
-\<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kit2824bam007-lab&layout=compact&hide_border=true&bg_color=FFFDF8&title_color=9277C5&text_color=555555](https://github-readme-stats.vercel.app/api/top-langs/?username=kit2824bam007-lab\&layout=compact\&hide_border=true\&bg_color=FFFDF8\&title_color=9277C5\&text_color=555555)" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kit2824bam007-lab&layout=compact&hide_border=true&bg_color=FFFDF8&title_color=9277C5&text_color=555555" />
 
-\</div>
+</div>
 
 ---
 
@@ -199,16 +200,14 @@ I regularly practise data structures, algorithms and programming challenges acro
 
 **Interested in technology, meaningful projects and opportunities to learn and collaborate.**
 
-\<div align="center">
+<div align="center">
 
-\<a href="mailto\:kit28.bam007\@gmail.com">Email Me\</a> •
-\<a href="[https://github.com/kit2824bam007-lab](https://github.com/kit2824bam007-lab)">GitHub\</a> •
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">LinkedIn\</a>
+<a href="mailto:kit28.bam007@gmail.com">Email Me</a> • <a href="https://github.com/kit2824bam007-lab">GitHub</a> • <a href="https://www.linkedin.com/">LinkedIn</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 *Always learning. Always building. Always improving.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=12,20,24\&height=100\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
 
-\</div>
+</div>
